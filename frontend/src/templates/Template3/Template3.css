@@ -1,0 +1,50 @@
+.w-800 {
+  max-width: 800px;
+}
+
+.template3 .invoice-title {
+  color: #7b3fe4;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.template3 .company-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #7b3fe4;
+}
+
+.template3 .billing-title {
+  color: #7b3fe4;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.template3 .light-purple-box {
+  background-color: #f4ecff;
+}
+
+.template3 .table-header {
+  background-color: #7b3fe4 !important;
+  color: white !important;
+}
+
+.template3 .totals-box {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.template3 .total-highlight {
+  color: #7b3fe4;
+  font-weight: bold;
+}
+
+.template3 .bank-title {
+  color: #7b3fe4;
+  font-weight: bold;
+}
+
+.template3 .note-title {
+  color: #7b3fe4;
+  font-weight: bold;
+}

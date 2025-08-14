@@ -1,0 +1,35 @@
+.invoice-template5 {
+  background: #fff5f5;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.invoice-template5 .invoice-title {
+  color: #cc0000; /* Red */
+  font-weight: bold;
+}
+
+.invoice-template5 .section-title {
+  color: #990000;
+  border-bottom: 2px solid #cc0000;
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+.invoice-template5 .logo {
+  max-height: 60px;
+}
+
+.invoice-template5 table thead {
+  background-color: #cc0000;
+  color: white;
+}
+
+.invoice-template5 table tbody tr:nth-child(even) {
+  background-color: #ffe5e5;
+}
+
+.invoice-template5 .notes {
+  border-top: 2px solid #cc0000;
+  padding-top: 10px;
+}

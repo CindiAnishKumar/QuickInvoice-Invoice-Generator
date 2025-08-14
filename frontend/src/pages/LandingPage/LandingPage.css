@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* ========== Hero ==========
+   (unchanged) */
+.hero {
+  background: #059646;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 15px; }
+.hero p { color: #e0e0e0; max-width: 600px; margin: 0 auto 30px; font-size: 1rem; }
+.buttons { display: flex; justify-content: center; gap: 15px; }
+.primary { background: #ffb300; color: black; border: none; padding: 12px 25px; border-radius: 30px; font-weight: 600; cursor: pointer; }
+.secondary {
+  display: inline-block; background: transparent; border: 2px solid white; color: white;
+  padding: 12px 25px; border-radius: 30px; font-weight: 500; cursor: pointer;
+  text-decoration: none; transition: all 0.3s ease;
+}
+.secondary:hover { background: white; color: #3385ff; }
+
+/* ========== Steps (2nd section) ========== */
+.steps { background: #f9fafb; padding: 60px 20px; text-align: center; }
+.steps h2 { font-size: 2rem; font-weight: 700; margin-bottom: 40px; }
+.steps h2 span { color: #3385ff; }
+.steps-container { max-width: 1100px; margin: 0 auto; }
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.step-card {
+  background: white; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  overflow: hidden; display: flex; flex-direction: column; transition: transform .3s ease, box-shadow .3s ease;
+}
+.step-card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+.step-top { padding: 30px; display: flex; justify-content: center; }
+.step-number {
+  width: 60px; height: 60px; border-radius: 50%; font-size: 1.5rem; font-weight: 700;
+  color: white; display: flex; align-items: center; justify-content: center; transition: transform .4s ease;
+}
+.step-card:hover .step-number { animation: bounce .6s ease; }
+@keyframes bounce { 0%,100%{transform:scale(1);} 50%{transform:scale(1.15);} }
+.step-bottom { padding: 20px; }
+.step-bottom h3 { margin: 0 0 10px; font-size: 1.1rem; font-weight: 600; }
+.step-bottom p { font-size: 0.9rem; color: #4b5563; }
+
+/* ========== Why Choose (3rd section) ========== */
+.why { background: #fff; padding: 80px 20px; }
+.why-title {
+  text-align: center; font-size: 3rem; font-weight: 700; margin-bottom: 40px;
+}
+.why-title span { color: #3385ff; }
+
+.why-container { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 80px; }
+
+/* Row layout */
+.feature-row { display: flex; align-items: center; gap: 40px; }
+.feature-row.reverse { flex-direction: row-reverse; }
+
+/* Image card with soft shadow */
+.feature-image {
+  flex: 1; background: #fff; border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  padding: 14px;
+}
+.img-frame {
+  position: relative; width: 100%;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(180deg, #f5f7fb, #eef2f7);
+  border-radius: 10px; overflow: hidden;
+}
+.img-frame img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.img-placeholder {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 0.95rem; color: #6b7280; opacity: .7; user-select: none;
+}
+
+/* Text content */
+.feature-content { flex: 1; }
+.feature-content h3 { font-size: 1.6rem; font-weight: 700; margin: 0 0 10px; }
+.feature-content p { color: #4b5563; max-width: 560px; margin: 0 0 14px; line-height: 1.6; }
+.feature-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.feature-list li { color: #1f2937; }
+.feature-list li::before { content: "•"; color: #3385ff; margin-right: 10px; font-weight: 700; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .feature-row, .feature-row.reverse { flex-direction: column; }
+  .feature-content { width: 100%; }
+}
+
+/* ========== CTA (4th section) ========== */
+.cta {
+  background: #059646;
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.cta h1 {
+ 
+  font-weight: 700; /* bold */
+ 
+}
+
+.cta p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+}
+
+.cta-btn {
+  background: #ffb800;
+  color: black;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.8rem 1.8rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+}
+.cta-subtext {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.invoice-footer {
+  background-color: #1e1e1e; /* Dark background */
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.invoice-footer-logo {
+  width: 60px;
+  margin-bottom: 0.5rem;
+}
+
+.invoice-footer-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.invoice-footer-text {
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+  opacity: 0.85;
+}
+
+.invoice-footer-subtext {
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  opacity: 0.75;
+}
+
+.invoice-footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.invoice-footer-icons a {
+  color: white;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.invoice-footer-icons a:hover {
+  color: #007bff; /* Blue hover effect */
+}
