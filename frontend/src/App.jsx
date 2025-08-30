@@ -3,7 +3,7 @@ import Menubar from "./components/Menubar";
 import { Toaster } from "react-hot-toast";
 import LandingPage from "./pages/LandingPage/LandingPage";
 import Dashboard from "./pages/Dashboard";
-import MainPage from "./pages/Mainpage";
+import MainPage from "./pages/MainPage";
 import PreviewPage from "./pages/PreviewPage";
 import UserSynchHandler from "./components/UserSyncHandler";
 import { RedirectToSignIn, SignedIn, SignedOut } from "@clerk/clerk-react";

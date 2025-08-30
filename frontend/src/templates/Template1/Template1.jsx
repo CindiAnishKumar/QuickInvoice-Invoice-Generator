@@ -64,7 +64,7 @@ const Template1 = ({data})=>{
                 <div className="table-responsive">
                     <table className="table table-bordered">
                         <thead>
-                            <tr>
+                            <tr >
                                 <th className="p-2 table-header">Item #Item Description</th>
                                 <th className="p-2 text-center table-header">Qty</th>
                                 <th className="p-2 text-end table-header">Rate</th>
@@ -73,7 +73,7 @@ const Template1 = ({data})=>{
                         </thead>
                         <tbody>
                             {data.items.map((item,index)=>(
-                                <tr>
+                                <tr key={item.id || index}>
                                     <td className="p-2">{item.name}</td>
                                     <td className="p-2 text-center">{item.qty}</td>
                                     <td className="p-2 text-end">₹{Number(item.amount)?.toFixed(2)}</td>

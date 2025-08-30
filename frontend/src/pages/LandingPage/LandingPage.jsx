@@ -90,7 +90,7 @@ export default function LandingPage() {
             <div className="feature-image">
               <div className="img-frame">
                 <span className="img-placeholder">Upload image 1 (why-1.png)</span>
-                <img src="public/images/1st image.png" alt="Easy to fill invoice details" />
+                <img src="images/Image1.png" alt="Easy to fill invoice details" />
               </div>
             </div>
             <div className="feature-content">
@@ -111,7 +111,7 @@ export default function LandingPage() {
             <div className="feature-image">
               <div className="img-frame">
                 <span className="img-placeholder">Upload image 2 (why-2.png)</span>
-                <img src="public/images/2nd Image.png" alt="Beautiful Dashboard" />
+                <img src="images/Image2.png" alt="Beautiful Dashboard" />
               </div>
             </div>
             <div className="feature-content">
@@ -133,7 +133,7 @@ export default function LandingPage() {
             <div className="feature-image">
               <div className="img-frame">
                 <span className="img-placeholder">Upload image 3 (why-3.png)</span>
-                <img src="public/images/3rd image.png" alt="Invoice Preview with Action Buttons" />
+                <img src="images/Image3.png" alt="Invoice Preview with Action Buttons" />
               </div>
             </div>
             <div className="feature-content">
@@ -154,7 +154,7 @@ export default function LandingPage() {
             <div className="feature-image">
               <div className="img-frame">
                 <span className="img-placeholder">Upload image 4 (why-4.png)</span>
-                <img src="public/images/4th image.png" alt="Send invoices instantly" />
+                <img src="images/Image4.png" alt="Send invoices instantly" />
               </div>
             </div>
             <div className="feature-content">
@@ -188,7 +188,7 @@ export default function LandingPage() {
       </section>
       {/* Footer Section*/}
       <section className="invoice-footer">
-          <img src="public/logo.webp" alt="QuickInvoice Logo" className="invoice-footer-logo" />
+          <img src="logo.webp" alt="QuickInvoice Logo" className="invoice-footer-logo" />
           <h3 className="invoice-footer-title">QuickInvoice</h3>
           <p className="invoice-footer-text">
             © 2025 QuickInvoice. All Rights Reserved.
